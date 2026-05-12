@@ -1,0 +1,33 @@
+{
+  "name": "devandrenarcizo/php-code-analyzer",
+  "description": "CLI analyzer for PHP and Laravel projects.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "nikic/php-parser": "^5.7",
+    "symfony/console": "^7.4",
+    "symfony/finder": "^7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5",
+    "phpstan/phpstan": "^2.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "DevAndreNarcizo\\CodeAnalyzer\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "DevAndreNarcizo\\CodeAnalyzer\\Tests\\": "tests/"
+    }
+  },
+  "bin": [
+    "bin/php-code-analyzer"
+  ],
+  "scripts": {
+    "test": "phpunit",
+    "analyse": "phpstan analyse --level=8 src tests"
+  }
+}
