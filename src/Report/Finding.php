@@ -6,12 +6,16 @@ namespace DevAndreNarcizo\CodeAnalyzer\Report;
 
 final readonly class Finding
 {
+    public const SEVERITY_ERROR = 'error';
+    public const SEVERITY_WARNING = 'warning';
+    public const SEVERITY_INFO = 'info';
+
     public function __construct(
         public string $rule,
         public string $file,
         public int $line,
         public string $message,
-        public string $severity = 'warning',
+        public string $severity = self::SEVERITY_WARNING,
     ) {
     }
 
